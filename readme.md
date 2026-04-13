@@ -1,3 +1,12 @@
+## Fork Info
+By default, SumatraPDF only loads configuration from `%LOCALAPPDATA%` if either:
+1. `SumatraPDF.exe` itself resides under `%LOCALAPPDATA%`
+2. The `-appdata` command-line flag is passed explicitly
+
+This fork removes that check and always loads configuration from `%LOCALAPPDATA%`, allowing `SumatraPDF.exe` to live anywhere without needing the `-appdata` flag.
+
+# Original Readme
+
 [![Build](https://github.com/sumatrapdfreader/sumatrapdf/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/sumatrapdfreader/sumatrapdf/actions/workflows/build.yml)
 ## SumatraPDF Reader
 

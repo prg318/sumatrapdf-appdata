@@ -132,6 +132,9 @@ TempStr GetAppDataDirTemp() {
         return gAppDataDir;
     }
     bool isPortable = IsRunningInPortableMode();
+    logf("Portable mode disabled in this build!  Settings will be loaded from LOCALAPPDATA!");
+    isPortable = false;
+
     TempStr dir = nullptr;
     if (isPortable) {
         dir = GetSelfExeDirTemp();
